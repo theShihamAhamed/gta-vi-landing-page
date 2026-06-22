@@ -1,159 +1,173 @@
-# GTA VI Landing Page Recreation
+<div align="center">
+  <h1>GTA VI Landing Page</h1>
+  <p>A cinematic GTA VI-inspired landing page recreation built to practice GSAP animations, ScrollTrigger, pinned sections, video scrubbing, and interactive frontend storytelling.</p>
 
-A cinematic **GTA VI landing page recreation** built with **React, Vite, Tailwind CSS, GSAP, and ScrollTrigger**.
+[![React](https://img.shields.io/badge/React-19-61DAFB?logo=react)](https://react.dev/)
+[![Vite](https://img.shields.io/badge/Vite-7-646CFF?logo=vite)](https://vitejs.dev/)
+[![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?logo=javascript)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+[![GSAP](https://img.shields.io/badge/GSAP-ScrollTrigger-88CE02?logo=greensock)](https://gsap.com/)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-38BDF8?logo=tailwindcss)](https://tailwindcss.com/)
+[![Deployed on Vercel](https://img.shields.io/badge/Deployed%20on-Vercel-black?logo=vercel)](https://gta-vi-landing-page-gold-one.vercel.app/)
 
-This project was created as a hands-on frontend animation project to practice and apply the GSAP concepts I learned, including scroll-triggered animations, pinned sections, timeline-based transitions, video scrubbing, masking effects, and responsive interactive landing page design.
+**[Live Demo](https://gta-vi-landing-page-gold-one.vercel.app/) · [GitHub Repository](https://github.com/theShihamAhamed/gta-vi-landing-page.git)**
 
-> This is a fan-made educational recreation inspired by the GTA VI landing page style. It is not an official Rockstar Games project.
-
-## Preview
-
-Live Demo: https://gta-vi-landing-page.vercel.app
-
-
-## About The Project
-
-This project recreates a visually rich **GTA VI-inspired landing page** using modern frontend technologies and cinematic animation techniques.
-
-The main goal of this project was to improve my understanding of **GSAP** and learn how professional landing pages use scroll-based storytelling, smooth transitions, pinned sections, and animated media to create an engaging user experience.
-
-The landing page includes a hero intro, animated GTA-style logo reveal, scroll-controlled video sections, character showcase sections, postcard-style media card, final trailer-style video section, and a coming-soon outro.
-
-Through this project, I focused on creating a smooth and interactive user experience while practicing real-world animation techniques used in modern web design.
+</div>
 
 ---
 
-## Built With
+## Table of Contents
 
-* React
-* Vite
-* JavaScript
-* GSAP
-* GSAP ScrollTrigger
-* `@gsap/react`
-* Tailwind CSS v4
-* React Responsive
-* HTML5 Video
-* CSS Masking
-* Custom Fonts
-* WebP, SVG, PNG, and MP4 assets
+* [Overview](#overview)
+* [Features](#features)
+* [Tech Stack](#tech-stack)
+* [Project Structure](#project-structure)
+* [Getting Started](#getting-started)
 
----
-
-## Key Features
-
-* GTA VI-inspired cinematic landing page
-* Modern React + Vite project setup
-* Smooth GSAP animations
-* ScrollTrigger-based animation control
-* Pinned scroll sections
-* Scroll-scrubbed video playback
-* Animated hero section
-* GTA-style logo reveal animation
-* Character showcase sections for Jason and Lucia
-* Scroll-triggered image movement
-* Fade-in and fade-out transitions
-* Responsive animation values
-* Custom font integration
-* Full-screen media sections
-* Postcard-style animated video card
-* Coming-soon outro section
-* Responsive layout for different screen sizes
+  * [Prerequisites](#prerequisites)
+  * [Installation](#installation)
+  * [Running the Development Server](#running-the-development-server)
+  * [Available Scripts](#available-scripts)
+* [Key Implementation Details](#key-implementation-details)
+* [Production Build Note](#production-build-note)
+* [Deployment](#deployment)
+* [Screenshots](#screenshots)
+* [Future Improvements](#future-improvements)
+* [Disclaimer](#disclaimer)
+* [Author](#author)
 
 ---
 
-## GSAP Concepts Practiced
+## Overview
 
-This project was mainly developed to practice GSAP animation concepts, including:
+GTA VI Landing Page is a cinematic frontend recreation inspired by the visual style and promotional feel of the GTA VI landing page.
 
-* `gsap.set()`
-* `gsap.to()`
-* `gsap.timeline()`
-* `ScrollTrigger`
-* Scroll pinning
-* Scroll scrubbing
-* Timeline sequencing
-* Scroll-based opacity changes
-* Scroll-based video control
-* CSS mask animation
-* Image movement animations
-* Element scaling
-* Fade transitions
-* Responsive animation values
-* React integration with `@gsap/react`
+This project was developed as a hands-on animation practice project after learning GSAP concepts. The main purpose was to understand how modern interactive landing pages use scroll-based animations, pinned sections, timeline sequencing, video scrubbing, masking effects, and responsive animation values to create an immersive storytelling experience.
+
+The project is built with React, Vite, Tailwind CSS, GSAP, and ScrollTrigger. It includes a hero intro, animated reveal effects, multiple scroll-controlled video sections, character showcase sections, a postcard-style media section, and a final coming-soon outro.
+
+> This is a fan-made educational recreation created only for learning and frontend animation practice.
 
 ---
 
-## Project Sections
+## Features
 
-### Navbar
+### Cinematic Landing Page
 
-A fixed navigation bar placed above the animated landing page content.
+* GTA VI-inspired visual design
+* Full-screen animated sections
+* Game-style promotional landing page layout
+* Smooth transitions between content sections
+* Media-heavy presentation using images, SVGs, WebP files, and MP4 videos
+
+### GSAP Animations
+
+* Scroll-based animation control with GSAP ScrollTrigger
+* Timeline-based animation sequencing
+* Smooth fade-in and fade-out effects
+* Element scaling and movement animations
+* Scroll-triggered image transitions
+* Responsive animation behavior for different screen sizes
+
+### ScrollTrigger Effects
+
+* Pinned sections during scrolling
+* Scrubbed animations based on scroll progress
+* Scroll-controlled video playback
+* Section-based animation triggers
+* Long-scroll storytelling experience
+
+### Video Scrubbing
+
+* Videos progress based on the user's scroll position
+* ScrollTrigger is used to control video playback timing
+* Creates a cinematic trailer-style web experience
+* Used across multiple video sections
 
 ### Hero Section
 
-The hero section introduces the landing page with GTA-style visuals, a large cinematic layout, trailer prompt, play button, and a scroll-based reveal animation.
+* Large cinematic intro layout
+* GTA-style visual composition
+* Animated reveal effect
+* Trailer call-to-action area
+* Play button design
+* Scroll-driven transition into the next section
 
-### First Video Section
+### Character Showcase Sections
 
-A pinned video section where the video playback progresses based on the user's scroll position.
+* Dedicated showcase sections for Jason and Lucia
+* Character images and supporting text content
+* Scroll-triggered image movement
+* Cinematic layout inspired by modern game landing pages
 
-### Jason Section
+### Postcard Media Section
 
-A character showcase section focused on Jason Duval, including text content, images, and scroll-based visual movement.
+* Stylized postcard-style content card
+* Embedded video area
+* Overlay image composition
+* Hover interaction
+* Call-to-action button
 
-### Second Video Section
+### Responsive UI
 
-Another scroll-controlled video section used as a transition into the next character section.
-
-### Lucia Section
-
-A character showcase section focused on Lucia Caminos, including multiple images, text content, and GSAP scroll animation effects.
-
-### Postcard Section
-
-A stylized postcard-style media section with video, overlay image, hover interaction, and call-to-action button.
-
-### Final Section
-
-A full-screen final video section controlled by scroll progress.
-
-### Outro Section
-
-A final coming-soon section with logo, release information, and platform logos.
+* Responsive layout for desktop, tablet, and mobile screens
+* Responsive GSAP animation values
+* Tailwind CSS utility-based styling
+* Optimized layout structure for different viewport sizes
 
 ---
 
-## Folder Structure
+## Tech Stack
+
+| Category                | Technology                       |
+| ----------------------- | -------------------------------- |
+| **Frontend Library**    | React                            |
+| **Build Tool**          | Vite                             |
+| **Language**            | JavaScript                       |
+| **Animation Library**   | GSAP                             |
+| **Scroll Animations**   | GSAP ScrollTrigger               |
+| **React GSAP Helper**   | `@gsap/react`                    |
+| **Styling**             | Tailwind CSS v4                  |
+| **Responsive Handling** | React Responsive                 |
+| **Media**               | HTML5 Video, WebP, SVG, PNG, MP4 |
+| **Deployment**          | Vercel                           |
+| **Package Manager**     | npm                              |
+
+---
+
+## Project Structure
 
 ```txt
-gta-vi-landing-page-main/
+gta-vi-landing-page/
 ├── constants/
-│   └── index.js
+│   └── index.js                  # Shared constants and reusable data
+│
 ├── public/
-│   ├── fonts/
-│   ├── images/
-│   └── videos/
+│   ├── fonts/                    # Custom local fonts
+│   ├── images/                   # Image, SVG, PNG, and WebP assets
+│   └── videos/                   # MP4 video assets used in scroll sections
+│
 ├── src/
 │   ├── sections/
-│   │   ├── ComingSoon.jsx
-│   │   ├── Final.jsx
-│   │   ├── FirstVideo.jsx
-│   │   ├── Hero.jsx
-│   │   ├── Jason.jsx
-│   │   ├── Lucia.jsx
-│   │   ├── NavBar.jsx
-│   │   ├── Outro.jsx
-│   │   ├── PostCard.jsx
-│   │   └── SecondVideo.jsx
-│   ├── App.jsx
-│   ├── index.css
-│   └── main.jsx
-├── eslint.config.js
-├── index.html
-├── package.json
-├── package-lock.json
-├── vite.config.js
+│   │   ├── ComingSoon.jsx        # Coming soon / release information section
+│   │   ├── Final.jsx             # Final scroll-controlled video section
+│   │   ├── FirstVideo.jsx        # First pinned video scrub section
+│   │   ├── Hero.jsx              # Main hero section
+│   │   ├── Jason.jsx             # Jason character showcase section
+│   │   ├── Lucia.jsx             # Lucia character showcase section
+│   │   ├── NavBar.jsx            # Fixed navigation bar
+│   │   ├── Outro.jsx             # Final outro section
+│   │   ├── PostCard.jsx          # Postcard-style media card section
+│   │   └── SecondVideo.jsx       # Second pinned video scrub section
+│   │
+│   ├── App.jsx                   # Main application composition
+│   ├── index.css                 # Global styles, Tailwind imports, custom fonts
+│   └── main.jsx                  # React application entry point
+│
+├── eslint.config.js              # ESLint configuration
+├── index.html                    # Vite HTML entry file
+├── package.json                  # Project dependencies and scripts
+├── package-lock.json             # npm lock file
+├── vite.config.js                # Vite configuration
 └── README.md
 ```
 
@@ -161,11 +175,12 @@ gta-vi-landing-page-main/
 
 ## Getting Started
 
-Follow these steps to run the project locally.
-
 ### Prerequisites
 
-Make sure you have **Node.js** and **npm** installed on your computer.
+Make sure you have the following installed on your computer:
+
+* **Node.js** 18 or later
+* **npm**
 
 Check your versions:
 
@@ -176,33 +191,32 @@ npm -v
 
 ---
 
-## Installation
+### Installation
 
-Clone the repository:
+1. **Clone the repository**
 
-```bash
-git clone git@github.com:theShihamAhamed/gta-vi-landing-page.git
-```
+   ```bash
+   git clone git@github.com:theShihamAhamed/gta-vi-landing-page.git
+   cd gta-vi-landing-page
+   ```
 
-Move into the project folder:
+2. **Install dependencies**
 
-```bash
-cd gta-vi-landing-page
-```
+   ```bash
+   npm install
+   ```
 
-Install dependencies:
+---
 
-```bash
-npm install
-```
+### Running the Development Server
 
-Start the development server:
+Start the Vite development server:
 
 ```bash
 npm run dev
 ```
 
-Open the local development URL shown in the terminal.
+Open the local development URL shown in your terminal.
 
 Usually it will be:
 
@@ -212,19 +226,13 @@ http://localhost:5173
 
 ---
 
-## Available Scripts
-
-### Run Development Server
+### Available Scripts
 
 ```bash
 npm run dev
 ```
 
-Starts the Vite development server.
-
----
-
-### Build For Production
+Runs the app in development mode using Vite.
 
 ```bash
 npm run build
@@ -232,90 +240,120 @@ npm run build
 
 Creates an optimized production build inside the `dist` folder.
 
----
-
-### Preview Production Build
-
 ```bash
 npm run preview
 ```
 
 Runs a local preview of the production build.
 
----
-
-### Run ESLint
-
 ```bash
 npm run lint
 ```
 
-Checks the project for linting issues.
+Runs ESLint to check code quality issues.
 
 ---
 
-## Important Production Build Note
+## Key Implementation Details
 
-This project uses component imports, so file name casing must be correct.
+### React Component-Based Structure
 
-The hero section file is named:
+The landing page is divided into multiple reusable section components. Each major visual section is separated into its own file inside the `src/sections/` folder. This keeps the project organized and makes each animation section easier to understand and maintain.
+
+### GSAP ScrollTrigger Integration
+
+GSAP ScrollTrigger is used to create scroll-based animations across the page. Sections are animated based on scroll position, allowing the page to behave like an interactive story rather than a static landing page.
+
+### Pinned Video Sections
+
+The video sections use ScrollTrigger pinning to keep a video fixed on screen while the user scrolls. During this pinned scroll period, the video playback is controlled using scroll progress, creating a trailer-like animation effect.
+
+### Scroll-Based Video Scrubbing
+
+Instead of playing some videos normally, the project connects video progress to the user's scroll position. As the user scrolls forward or backward, the video moves forward or backward accordingly.
+
+This technique creates a cinematic experience commonly seen in premium product pages and interactive storytelling websites.
+
+### GSAP Timeline Animations
+
+GSAP timelines are used to sequence multiple animations in a controlled order. This helps create smooth transitions between opacity changes, movement, scaling, and reveal effects.
+
+### CSS Mask Reveal Animation
+
+The hero section uses a mask-style reveal effect to create a visually interesting transition. GSAP controls the animation values, while CSS handles the visual masking behavior.
+
+### Responsive Animation Values
+
+Some animation values are adjusted based on screen size. This helps keep the animation experience smooth and visually balanced across desktop, tablet, and mobile screens.
+
+### Tailwind CSS Styling
+
+Tailwind CSS is used for styling the layout, typography, spacing, positioning, and responsive design. This makes the UI easier to build and modify without writing large amounts of custom CSS.
+
+### Media Asset Usage
+
+The project uses multiple media assets, including images, SVGs, WebP files, and MP4 videos. These assets help recreate a cinematic game landing page atmosphere.
+
+## Deployment
+
+This project is deployed on Vercel.
+
+**Live Demo:**
 
 ```txt
-Hero.jsx
+https://gta-vi-landing-page-gold-one.vercel.app/
 ```
 
-So the import in `src/App.jsx` should be:
+For Vercel deployment, the project uses the standard Vite build output.
 
-```js
-import Hero from "./sections/Hero";
-```
-
-Not:
-
-```js
-import Hero from "./sections/hero";
-```
-
-This is important because Windows may allow incorrect casing, but Linux-based deployment platforms like Vercel, Netlify, and GitHub Actions are case-sensitive.
+| Setting              | Value           |
+| -------------------- | --------------- |
+| **Framework Preset** | Vite            |
+| **Install Command**  | `npm install`   |
+| **Build Command**    | `npm run build` |
+| **Output Directory** | `dist`          |
 
 ---
 
-## What I Learned
+## Screenshots
 
-Through this project, I practiced:
+Screenshots will be added soon.
 
-* Building a modern animated landing page with React
-* Setting up a Vite frontend project
-* Using GSAP in a React project
-* Registering and using ScrollTrigger
-* Creating scroll-based animation timelines
-* Pinning sections while scrolling
-* Scrubbing animations based on scroll progress
-* Controlling video playback through scroll position
-* Creating cinematic reveal animations
-* Using CSS masks for creative visual effects
-* Creating responsive animation values
-* Organizing a landing page into reusable React sections
-* Styling a modern UI with Tailwind CSS
-* Working with image, video, font, and SVG assets
-* Understanding how professional landing pages use animation for storytelling
+Suggested screenshots to add:
+
+```txt
+public/screenshots/hero.png
+public/screenshots/video-section.png
+public/screenshots/jason-section.png
+public/screenshots/lucia-section.png
+public/screenshots/postcard-section.png
+public/screenshots/outro-section.png
+```
+
+Example format:
+
+```md
+![Hero Section](public/screenshots/hero.png)
+![Jason Section](public/screenshots/jason-section.png)
+![Lucia Section](public/screenshots/lucia-section.png)
+```
 
 ---
 
 ## Future Improvements
 
-* Add a real trailer modal when clicking the play button
 * Add screenshots and demo GIFs to the README
-* Deploy the project using Vercel or Netlify
-* Improve accessibility with better image `alt` text
+* Add a trailer modal when clicking the play button
+* Improve accessibility with meaningful image `alt` text
 * Add loading states for large video assets
-* Optimize videos for faster page loading
+* Optimize video sizes for faster loading
 * Add mobile-specific animation refinements
-* Add page transition effects
-* Add sound toggle or trailer audio option
 * Improve SEO metadata
+* Add Open Graph preview image
 * Add a custom favicon
-* Add performance optimization for media-heavy sections
+* Add smoother page transition effects
+* Improve media loading performance
+* Add fallback content for slow network connections
 
 ---
 
@@ -325,10 +363,16 @@ Through this project, I practiced:
 git@github.com:theShihamAhamed/gta-vi-landing-page.git
 ```
 
-GitHub Profile:
+GitHub Repository:
 
 ```txt
-https://github.com/theShihamAhamed
+https://github.com/theShihamAhamed/gta-vi-landing-page.git
+```
+
+Live Demo:
+
+```txt
+https://gta-vi-landing-page-gold-one.vercel.app/
 ```
 
 ---
@@ -349,5 +393,6 @@ Developed by **Shiham Ahamed**
 
 ```txt
 GitHub: https://github.com/theShihamAhamed
-Repository: git@github.com:theShihamAhamed/gta-vi-landing-page.git
+Repository: https://github.com/theShihamAhamed/gta-vi-landing-page.git
+Live Demo: https://gta-vi-landing-page-gold-one.vercel.app/
 ```
